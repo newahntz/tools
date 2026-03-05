@@ -5,7 +5,7 @@ RHOST = '10.65.134.254'
 RPORT = 8000
 
 # choose your wordlist, rockyou default
-with open('/home/newahntz/tools/SecLists/Passwords/Leaked-Databases/rockyou.txt', 'r', errors='ignore') as wl:
+with open('/usr/share/wordlists/rockyou.txt', 'r', errors='ignore') as wl:
     count = 0
     for line in wl:
         count += 1
